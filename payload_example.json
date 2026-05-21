@@ -1,0 +1,18 @@
+{
+  "input": {
+    "mode": "bundle_samples",
+    "include_preview": true,
+    "max_samples": 1,
+    "samples": [
+      {
+        "track_id": 11,
+        "frame_idx": 1533,
+        "bbox": [8, 8, 82, 180],
+        "role": "REF",
+        "team": null,
+        "image_mode": "padded_crop",
+        "image_b64": "BASE64_JPEG_HERE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+payload_*.json
+!payload_example.json
+sam3_probe_payload*.json
+sam3_probe_response*.json
+responses/
